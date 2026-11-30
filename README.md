@@ -4,7 +4,7 @@ A curated collection of outstanding papers in AI-era education, covering AI appl
 
 ## 📊 Statistics
 
-- **Total Papers**: 173
+- **Total Papers**: 174
 - **Last Updated**: 2025-06-09
 - **Time Coverage**: 2019-2025
 
@@ -201,6 +201,7 @@ A curated collection of outstanding papers in AI-era education, covering AI appl
 - **[How to Engage Your Readers? Generating Guiding Questions to Promote Active Reading](https://arxiv.org/pdf/2407.14309)**
 - **[Utilizing large language models for EFL essay grading: An examination of reliability and validity in rubric-based assessments](https://doi.org/10.1111/bjet.13494)**
 - **[“My Grade is Wrong!”: A Contestable AI Framework for Interactive Feedback in Evaluating Student Essays](http://arxiv.org/abs/2409.07453)**
+- **[Adversarial Math Word Problem Generation](https://aclanthology.org/2024.findings-emnlp.292/)**
 <!-- PAPERS_END:intersection_content -->
 
 ### 🎓 Education-Focused
