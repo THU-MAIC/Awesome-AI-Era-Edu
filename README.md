@@ -232,6 +232,7 @@ A curated collection of outstanding papers in AI-era education, covering AI appl
 - **[A Meta-Analysis of the Factor Structure of the Classroom Assessment Scoring System (CLASS)](https://www.tandfonline.com/doi/full/10.1080/00220973.2018.1551184#d1e1418)**
 - **[Where I feel the most connected:” Community of Inquiry supporting sense of belonging in a HyFlex engineering course](https://www.sciencedirect.com/science/article/pii/S1096751623000283)**
 - **[School Engagement: Potential of the Concept, State of the Evidence ](https://psycnet.apa.org/record/2004-13809-003)**
+- **[ReMynd](https://remyndai.com)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - **[Assessment and the co-regulation of learning in the classroom ](https://doi.org/10.1080/0969594X.2019.1609411 )**
 <!-- PAPERS_END:education_theory -->
 
